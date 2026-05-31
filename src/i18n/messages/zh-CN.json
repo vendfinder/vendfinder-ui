@@ -208,6 +208,7 @@
     "state": "省/州",
     "zipCode": "邮编",
     "phone": "电话",
+    "country": "国家/地区",
     "firstNamePlaceholder": "小明",
     "lastNamePlaceholder": "张",
     "addressPlaceholder": "中山路123号",

@@ -24,12 +24,14 @@ import {
   Mail,
   Phone,
   Home,
+  Globe,
   Loader2,
 } from 'lucide-react';
 import { useCart } from '@/context/CartContext';
 import { useAuth } from '@/context/AuthContext';
 import { useFormattedPrice } from '@/hooks/useFormattedPrice';
 import { useTranslations } from 'next-intl';
+import { countries } from '@/lib/countries';
 import {
   createCheckout,
   createPayPalCheckout,
@@ -68,6 +70,7 @@ function CheckoutForm() {
     city: '',
     state: '',
     zip: '',
+    country: 'US',
     phone: '',
   });
 
@@ -112,6 +115,7 @@ function CheckoutForm() {
       shipping_city: shipping.city,
       shipping_state: shipping.state,
       shipping_zip: shipping.zip,
+      shipping_country: shipping.country,
     };
   }
 
@@ -122,7 +126,8 @@ function CheckoutForm() {
       shipping.address &&
       shipping.city &&
       shipping.state &&
-      shipping.zip
+      shipping.zip &&
+      shipping.country
     );
   }
 
@@ -146,6 +151,14 @@ function CheckoutForm() {
             billing_details: {
               name: `${shipping.firstName} ${shipping.lastName}`,
               email: user.email,
+              phone: shipping.phone || undefined,
+              address: {
+                line1: shipping.address,
+                city: shipping.city,
+                state: shipping.state,
+                postal_code: shipping.zip,
+                country: shipping.country,
+              },
             },
           },
         });
@@ -303,6 +316,31 @@ function CheckoutForm() {
                 </div>
               </div>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div className="sm:col-span-2">
+                  <label className="text-[11px] text-muted font-semibold uppercase tracking-wider mb-1.5 block">
+                    {t('checkout.country')}
+                  </label>
+                  <div className="relative">
+                    <Globe
+                      size={14}
+                      className="absolute left-3 top-1/2 -translate-y-1/2 text-muted/40 pointer-events-none"
+                    />
+                    <select
+                      required
+                      value={shipping.country}
+                      onChange={(e) =>
+                        setShipping((s) => ({ ...s, country: e.target.value }))
+                      }
+                      className="w-full bg-surface border border-border rounded-xl pl-9 pr-4 py-2.5 text-sm text-foreground focus:outline-none focus:border-primary/40 focus:ring-1 focus:ring-primary/20 transition-all appearance-none"
+                    >
+                      {countries.map((c) => (
+                        <option key={c.code} value={c.code}>
+                          {c.name}
+                        </option>
+                      ))}
+                    </select>
+                  </div>
+                </div>
                 {shippingFields.map((field) => {
                   const Icon = field.icon;
                   return (

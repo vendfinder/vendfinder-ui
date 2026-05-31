@@ -208,6 +208,7 @@
     "state": "Estado",
     "zipCode": "Código postal",
     "phone": "Teléfono",
+    "country": "País",
     "firstNamePlaceholder": "Juan",
     "lastNamePlaceholder": "Pérez",
     "addressPlaceholder": "Av. Reforma 123",

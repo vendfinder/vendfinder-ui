@@ -208,6 +208,7 @@
     "state": "Estado",
     "zipCode": "CEP",
     "phone": "Telefone",
+    "country": "País",
     "firstNamePlaceholder": "João",
     "lastNamePlaceholder": "Silva",
     "addressPlaceholder": "Rua Exemplo, 123",

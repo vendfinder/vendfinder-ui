@@ -208,6 +208,7 @@
     "state": "Bundesland",
     "zipCode": "Postleitzahl",
     "phone": "Telefon",
+    "country": "Land",
     "firstNamePlaceholder": "Max",
     "lastNamePlaceholder": "Mustermann",
     "addressPlaceholder": "Musterstraße 123",

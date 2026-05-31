@@ -208,6 +208,7 @@
     "state": "都道府県",
     "zipCode": "郵便番号",
     "phone": "電話番号",
+    "country": "国",
     "firstNamePlaceholder": "太郎",
     "lastNamePlaceholder": "山田",
     "addressPlaceholder": "東京都渋谷区1-2-3",

@@ -208,6 +208,7 @@
     "state": "Région",
     "zipCode": "Code postal",
     "phone": "Téléphone",
+    "country": "Pays",
     "firstNamePlaceholder": "Jean",
     "lastNamePlaceholder": "Dupont",
     "addressPlaceholder": "123 Rue Principale",

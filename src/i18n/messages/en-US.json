@@ -208,6 +208,7 @@
     "state": "State",
     "zipCode": "ZIP Code",
     "phone": "Phone",
+    "country": "Country",
     "firstNamePlaceholder": "John",
     "lastNamePlaceholder": "Doe",
     "addressPlaceholder": "123 Main St",

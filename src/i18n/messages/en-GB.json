@@ -208,6 +208,7 @@
     "state": "County",
     "zipCode": "Postcode",
     "phone": "Phone",
+    "country": "Country",
     "firstNamePlaceholder": "James",
     "lastNamePlaceholder": "Smith",
     "addressPlaceholder": "10 Downing Street",
